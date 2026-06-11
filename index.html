@@ -1,367 +1,219 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Tejas Sharma is an ASU Computer Science student working across sustainability, climate and spatial data systems, machine learning, scientific computing, and computational molecular design directions."
-    />
-    <meta name="author" content="Tejas Sharma" />
-    <meta property="og:title" content="Tejas Sharma | Research-Tech Portfolio" />
-    <meta
-      property="og:description"
-      content="Computational modeling, machine learning, sustainable systems, and emerging DNA nanotechnology research directions."
-    />
-    <title>Tejas Sharma | Computational Systems Portfolio</title>
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <canvas id="research-canvas" aria-hidden="true"></canvas>
-    <div class="atmosphere" aria-hidden="true">
-      <div class="orb orb-a"></div>
-      <div class="orb orb-b"></div>
-      <div class="topographic-band"></div>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tejas Sharma — Computational Modeling, ML &amp; Sustainable Systems</title>
+<meta name="description" content="Tejas Sharma — ASU Computer Science student working across machine learning, spatial/environmental data, scientific computing, and computational molecular design." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23060A12'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='52' fill='%232DD4BF' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg-stack" aria-hidden="true">
+  <div class="bg-plate" id="plate-hero"></div>
+  <div class="bg-plate" id="plate-research"></div>
+  <div class="bg-plate" id="plate-contact"></div>
+</div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="bg-veil" aria-hidden="true"></div>
+<div id="orb" aria-hidden="true"></div>
+
+<nav class="bar" id="nav">
+  <a href="#top" class="brand"><span class="mark">TS</span>Tejas Sharma</a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a>
+    <a href="#skills">Skills</a><a href="#timeline">Experience</a>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+</nav>
+<div id="mobileNav">
+  <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a>
+  <a href="#skills">Skills</a><a href="#timeline">Experience</a><a href="#contact">Get in touch</a>
+</div>
+
+<main class="content" id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero-tag reveal">
+        <span>Sustainability &amp; climate data</span><span>Machine learning</span>
+        <span>Scientific computing</span><span>Molecular self-assembly</span>
+      </div>
+      <h1 class="hero-h reveal">Computational modeling, machine learning, and <em>sustainable systems</em>.</h1>
+      <p class="hero-sub reveal"><strong>Computer Science student at Arizona State University</strong>, working across machine learning, spatial and environmental data, and scientific computing — and now moving toward computational design for molecular self-assembly and DNA nanotechnology.</p>
+      <div class="cta-row reveal">
+        <a href="#projects" class="btn primary">View projects →</a>
+        <a href="#research" class="btn ghost">Research direction</a>
+        <a href="#contact" class="btn ghost">Contact me</a>
+      </div>
     </div>
-    <div class="cursor-field" aria-hidden="true"></div>
+    <div class="scroll-hint">Scroll — terrain to lattice</div>
+  </section>
 
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Tejas Sharma home">
-        <span class="brand-mark">TS</span>
-        <span class="brand-text">Tejas Sharma</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#profile">Profile</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
 
-    <main>
-      <section id="home" class="section hero-section" data-stage="urban-data">
-        <div class="hero-layout">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">ASU Computer Science · Sustainability · Scientific Computing</p>
-            <h1>Computational systems for climate, cities, and molecular design.</h1>
-            <p class="hero-lede">
-              I am Tejas Sharma, a Computer Science student at Arizona State University working
-              across machine learning, spatial and environmental data, computational modeling, and
-              emerging research directions in molecular self-assembly and DNA nanotechnology.
-            </p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="button button-primary" href="#projects">View Projects</a>
-              <a class="button button-quiet" href="#research">Research Direction</a>
-              <a class="button button-ghost" href="#contact">Contact</a>
-            </div>
-          </div>
-
-          <aside class="mission-console reveal" aria-label="Portfolio focus summary">
-            <div class="console-header">
-              <span>Research Direction</span>
-              <span class="live-dot"></span>
-            </div>
-            <h2>Sustainable systems thinking, moving toward nanoscale computation.</h2>
-            <p>
-              Preparing for and exploring computational bionanotechnology, molecular
-              self-assembly, and DNA nanotechnology research directions connected to Professor
-              Petr Šulc's area, while building from climate, spatial modeling, and ML work.
-            </p>
-            <dl class="metric-grid">
-              <div>
-                <dt>Base</dt>
-                <dd>ASU CS</dd>
-              </div>
-              <div>
-                <dt>Methods</dt>
-                <dd>ML + simulation</dd>
-              </div>
-              <div>
-                <dt>Systems</dt>
-                <dd>Climate to molecular</dd>
-              </div>
-            </dl>
-          </aside>
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="idx">01</span> Profile</div>
+      <div class="about-grid">
+        <div class="about-body reveal">
+          <h2 class="sec">An interdisciplinary path through data, cities, and computation.</h2>
+          <p>I'm an undergraduate Computer Science researcher at ASU drawn to problems that sit between fields — where environmental systems, large datasets, and computational methods meet. Most of my work so far has lived at the intersection of <strong>sustainability and applied machine learning</strong>.</p>
+          <p>As a Research Trainee at ASU's Rob Walton College of Global Futures, I studied <strong>drought propagation</strong> — comparing Random Forest, MLP, NN-GLS, and RF-GLS models to trace the lag between meteorological and hydrological drought indicators, working with geospatial raster and vector data and reporting results in an autonomous research environment.</p>
+          <p>Alongside research, I build things: full-stack and cloud software, interactive climate dashboards, large-scale data visualizations, and Python simulation prototypes. That mix of <strong>engineering practice and research curiosity</strong> is what I bring to new problems — including the molecular-design work I'm preparing for now.</p>
         </div>
-      </section>
-
-      <section id="profile" class="section profile-section" data-stage="sustainable-city">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Profile</p>
-          <h2>A research-oriented CS portfolio built around real systems.</h2>
+        <div class="fact-card reveal">
+          <h4>At a glance</h4>
+          <div class="fact-row"><span class="k">Studying</span><span class="v">B.S. Computer Science, ASU</span></div>
+          <div class="fact-row"><span class="k">Based in</span><span class="v">Tempe, Arizona</span></div>
+          <div class="fact-row"><span class="k">Focus</span><span class="v">ML · Spatial data · Sci-computing</span></div>
+          <div class="fact-row"><span class="k">Exploring</span><span class="v">Molecular self-assembly</span></div>
+          <div class="fact-row"><span class="k">Coursework</span><span class="v">ML · Prob &amp; Stats · Lin. Algebra</span></div>
+          <div class="fact-row"><span class="k">Toolset</span><span class="v">Python · QGIS · D3 · Streamlit</span></div>
         </div>
-        <div class="profile-grid">
-          <article class="text-panel reveal">
-            <p>
-              My work is rooted in the practical side of computation: modeling environmental risk,
-              building data-driven tools, and turning complex system behavior into interfaces,
-              simulations, and readable analysis.
-            </p>
-            <p>
-              The common thread is sustainability and scientific computing. I am interested in
-              how spatial data, ML, and simulation can help explain physical systems, from urban
-              water and climate patterns to constrained self-assembly at the molecular scale.
-            </p>
-          </article>
-          <div class="signal-stack reveal" aria-label="Profile themes">
-            <div class="signal-row">
-              <span>01</span>
-              <strong>Environmental data systems</strong>
-              <p>Water-risk, drought propagation, spatial modeling, GIS/raster reasoning.</p>
-            </div>
-            <div class="signal-row">
-              <span>02</span>
-              <strong>Computational methods</strong>
-              <p>Machine learning, stochastic simulation, scientific software, visual analytics.</p>
-            </div>
-            <div class="signal-row">
-              <span>03</span>
-              <strong>Nanoscale design direction</strong>
-              <p>Self-assembly, DNA nanotechnology, sequence design, inverse-design thinking.</p>
-            </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
+
+  <section id="research">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="idx">02</span> Research focus</div>
+      <h2 class="sec reveal">From climate and spatial ML toward computational molecular design.</h2>
+      <p class="sec-lead reveal">My research arc has moved from environmental and spatial modeling into the kind of simulation-driven, structure-oriented computation that underlies molecular systems — connected by a shared interest in how complex behavior emerges from simple rules.</p>
+      <div class="focus-grid">
+        <div class="focus-card reveal"><div class="n">Where I started</div><h3>Climate &amp; spatial ML</h3><p>Drought propagation modeling, SPI/SRI hydrologic indicators, raster/vector alignment, and model evaluation with RMSE, MAE, R², and spatial train-test validation.</p></div>
+        <div class="focus-card reveal"><div class="n">Where I work now</div><h3>Scientific computing</h3><p>Reproducible Python notebooks, stochastic simulation, feature engineering, and data pipelines — building reliable workflows for messy scientific datasets.</p></div>
+        <div class="focus-card reveal"><div class="n">Where I'm heading</div><h3>Molecular self-assembly</h3><p>Voxel target structures, bond and adjacency networks, addressable building blocks, and stochastic assembly — computational design at the nanoscale.</p></div>
+      </div>
+      <div class="exploring reveal">
+        <div class="inner">
+          <div class="pulse"></div>
+          <div class="txt">
+            <div class="label">Currently exploring</div>
+            <h3>Computational bionanotechnology &amp; DNA nanotechnology</h3>
+            <p>I'm currently preparing for and exploring research directions in computational bionanotechnology, molecular self-assembly, and DNA nanotechnology — the area connected to Professor Petr Šulc's work. My recent self-assembly prototype, which models minimal-complexity inverse design with bond networks and stochastic growth, is a first step toward that direction. (I'm not yet a member of the lab — this reflects the research path I'm building toward.)</p>
           </div>
         </div>
-      </section>
+      </div>
+    </div>
+  </section>
 
-      <section id="research" class="section research-section" data-stage="molecular-bridge">
-        <div class="section-heading narrow reveal">
-          <p class="eyebrow">Research Focus</p>
-          <h2>From climate-scale signals to molecular-scale structure.</h2>
-          <p>
-            The site background follows the same transition: environmental grids and urban
-            infrastructure give way to lattice, node-bond, and DNA-inspired motifs as the page
-            moves into research and project work.
-          </p>
-        </div>
-        <div class="research-grid">
-          <article class="research-card reveal">
-            <span class="card-index">01</span>
-            <h3>Sustainability and spatial ML</h3>
-            <p>
-              Climate-oriented computation, drought propagation, raster/GIS workflows, and ML
-              methods for interpreting environmental systems.
-            </p>
-          </article>
-          <article class="research-card reveal">
-            <span class="card-index">02</span>
-            <h3>Scientific computing and simulation</h3>
-            <p>
-              Computational models that test constraints, compare system behavior, and keep
-              complex technical ideas understandable.
-            </p>
-          </article>
-          <article class="research-card reveal">
-            <span class="card-index">03</span>
-            <h3>Self-assembly and DNA nanotechnology</h3>
-            <p>
-              Preparing for research directions in molecular self-assembly, nanoscale systems,
-              sequence design, and computational molecular design.
-            </p>
-          </article>
-        </div>
-      </section>
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
 
-      <section id="projects" class="section projects-section" data-stage="project-lab">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Selected Work</p>
-          <h2>Projects with a clear technical and research signal.</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card project-feature reveal">
-            <div class="project-meta">
-              <span>Computational Modeling</span>
-              <span>May 2026</span>
-            </div>
-            <h3>Constraint-Based 3D Self-Assembly and Minimal Complexity Inverse Design</h3>
-            <p class="impact">
-              A Python prototype exploring how reusable building blocks, adjacency rules, and
-              compatibility constraints influence self-assembly outcomes.
-            </p>
-            <ul>
-              <li>Modeled voxel-based targets, bond networks, and fully addressable structures.</li>
-              <li>Compared reduced component sets against specificity and off-target growth behavior.</li>
-              <li>Connected inverse-design tradeoffs to sustainable, constraint-aware systems thinking.</li>
-            </ul>
-            <div class="pill-row">
-              <span>Python</span>
-              <span>Computational Modeling</span>
-              <span>Stochastic Simulation</span>
-              <span>Self-Assembly</span>
-            </div>
-          </article>
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="idx">03</span> Selected work</div>
+      <h2 class="sec reveal">Projects spanning research prototypes and engineering.</h2>
+      <p class="sec-lead reveal">A curated selection — from a bio-inspired self-assembly simulation to climate dashboards and large-scale data visualization.</p>
+      <div class="proj-grid">
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>Minimal-Complexity 3D Self-Assembly</h3><span class="yr">2026</span></div>
+          <div class="impact">A bio-inspired computational model of how simple parts assemble into target shapes.</div>
+          <ul><li>Built a Python prototype modeling voxel target structures, adjacency and bond networks.</li><li>Compared fully-addressable vs. reduced building-block strategies under compatibility constraints.</li><li>Studied stochastic assembly and off-target growth to test design reliability.</li><li>Found that reducing unique block species only works when assembly specificity is preserved.</li></ul>
+          <div class="pills"><span class="pill">Python</span><span class="pill">Stochastic simulation</span><span class="pill">Computational modeling</span><span class="pill">Self-assembly</span></div>
+        </article>
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>Drought Propagation &amp; Spatial ML</h3><span class="yr">2026</span></div>
+          <div class="impact">Tracing the lag between meteorological and hydrological drought with ML.</div>
+          <ul><li>Compared Random Forest, MLP, NN-GLS, and RF-GLS models on SPI/SRI indicators.</li><li>Evaluated with RMSE, MAE, R², feature importance, and spatial train-test validation.</li><li>Aligned geospatial raster and vector datasets for reproducible analysis.</li><li>Produced research documentation and visualizations for scientific reporting.</li></ul>
+          <div class="pills"><span class="pill">Python</span><span class="pill">Scikit-learn</span><span class="pill">QGIS</span><span class="pill">Spatial validation</span></div>
+        </article>
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>RaDDOS — Cyber Threat Map</h3><span class="yr">2025</span></div>
+          <div class="impact">A real-time, self-contained visualization of global attack traffic.</div>
+          <ul><li>Built an interactive map covering 247 countries and ~100,000 cities.</li><li>Used D3.js with TopoJSON, runnable in an isolated environment with no external lookups.</li><li>Demonstrated large-scale data acquisition, processing pipelines, and system design.</li></ul>
+          <div class="pills"><span class="pill">D3.js</span><span class="pill">TopoJSON</span><span class="pill">Data pipelines</span></div>
+        </article>
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>Climate Data Visualization Dashboard</h3><span class="yr">2025</span></div>
+          <div class="impact">Interactive climate signals for Phoenix and Ahmedabad in one view.</div>
+          <ul><li>Visualized temperature, precipitation, and solar-radiation data across two cities.</li><li>Handled data acquisition, signal processing, and scientific visualization.</li><li>Built an accessible interface with Streamlit and Plotly.</li></ul>
+          <div class="pills"><span class="pill">Python</span><span class="pill">Streamlit</span><span class="pill">Plotly</span></div>
+        </article>
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>Carbon Footprint Calculator</h3><span class="yr">2026</span></div>
+          <div class="impact">Making personal carbon impact legible through a simple web app.</div>
+          <ul><li>Estimated emissions using statistical modeling from user inputs.</li><li>Communicated scientific findings through an accessible Streamlit interface.</li></ul>
+          <div class="pills"><span class="pill">Python</span><span class="pill">Streamlit</span><span class="pill">Statistical modeling</span></div>
+        </article>
+        <article class="proj reveal"><span class="glow"></span>
+          <div class="top"><h3>Raspberry Pi Web &amp; IoT</h3><span class="yr">2023</span></div>
+          <div class="impact">Bridging software and hardware on a single-board computer.</div>
+          <ul><li>Deployed a Next.js web app over Cloudflare tunnels on a Raspberry Pi.</li><li>Integrated live camera streaming via Python and FastAPI.</li><li>Controlled LEDs, motors, and sensors through GPIO pins.</li></ul>
+          <div class="pills"><span class="pill">Next.js</span><span class="pill">FastAPI</span><span class="pill">Python</span><span class="pill">GPIO / IoT</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span>Sustainability App</span>
-              <span>Apr 2026</span>
-            </div>
-            <h3>Carbon Calculator</h3>
-            <p class="impact">
-              A Streamlit app that helps users understand carbon-footprint inputs and results.
-            </p>
-            <ul>
-              <li>Designed a practical user flow for collecting inputs and presenting emissions-related outputs.</li>
-              <li>Translated sustainability concepts into a clear interactive software workflow.</li>
-            </ul>
-            <div class="pill-row">
-              <span>Streamlit</span>
-              <span>Python</span>
-              <span>Data Apps</span>
-            </div>
-          </article>
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
 
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span>Cyber/Data Visualization</span>
-              <span>Aug-Dec 2025</span>
-            </div>
-            <h3>RaDDOS</h3>
-            <p class="impact">
-              A simplified, customizable cyber threat map using D3.js and TopoJSON.
-            </p>
-            <ul>
-              <li>Mapped 247 countries with a responsive visualization interface.</li>
-              <li>Designed for isolated environments without external lookup dependencies.</li>
-            </ul>
-            <div class="pill-row">
-              <span>D3.js</span>
-              <span>TopoJSON</span>
-              <span>JavaScript</span>
-            </div>
-          </article>
+  <section id="skills">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="idx">04</span> Toolset</div>
+      <h2 class="sec reveal">Skills, grouped by how I actually use them.</h2>
+      <div class="skill-grid">
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Scientific computing &amp; ML</h4><div class="skill-list"><span>Python</span><span>NumPy</span><span>pandas</span><span>Scikit-learn</span><span>TensorFlow (basics)</span><span>Stochastic simulation</span><span>Statistical modeling</span><span>Feature engineering</span><span>Random Forest</span><span>MLP / Neural networks</span></div></div>
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Data &amp; visualization</h4><div class="skill-list"><span>Plotly</span><span>Streamlit</span><span>Matplotlib</span><span>D3.js</span><span>Jupyter</span><span>Google Colab</span><span>SQL</span><span>Data pipelines</span><span>Excel</span></div></div>
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Geospatial &amp; remote sensing</h4><div class="skill-list"><span>QGIS</span><span>Raster / vector data</span><span>Landsat analysis</span><span>Hydrologic indicators</span><span>Spatial joins</span><span>Climate datasets</span></div></div>
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Systems &amp; development</h4><div class="skill-list"><span>Git / GitHub</span><span>Linux</span><span>Next.js</span><span>FastAPI</span><span>Cloud services</span><span>Raspberry Pi GPIO / IoT</span></div></div>
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Computational design</h4><div class="skill-list"><span>Computational modeling</span><span>Self-assembly modeling</span><span>Bond / adjacency networks</span><span>Voxel structures</span><span>Constraint design</span></div></div>
+        <div class="skill-cat reveal"><h4><span class="dot"></span>Research &amp; communication</h4><div class="skill-list"><span>Scientific writing</span><span>Technical reporting</span><span>Research synthesis</span><span>Stakeholder communication</span><span>Reproducible notebooks</span></div></div>
+      </div>
+    </div>
+  </section>
 
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span>IoT / Full Stack</span>
-              <span>Aug-Oct 2023</span>
-            </div>
-            <h3>Raspberry Pi Web and IoT Project</h3>
-            <p class="impact">
-              A Raspberry Pi 5 system integrating live camera streaming, device control, and
-              monitoring through a web interface.
-            </p>
-            <ul>
-              <li>Built a Next.js interface connected to LEDs, motors, sensors, and a camera module.</li>
-              <li>Used the project to connect software, hardware, automation, and real-world feedback.</li>
-            </ul>
-            <div class="pill-row">
-              <span>Next.js</span>
-              <span>Raspberry Pi</span>
-              <span>Python</span>
-              <span>IoT</span>
-            </div>
-          </article>
-        </div>
-      </section>
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
 
-      <section id="skills" class="section skills-section" data-stage="systems-map">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Capabilities</p>
-          <h2>Organized by the way research software actually gets built.</h2>
-        </div>
-        <div class="skills-layout">
-          <article class="skill-panel reveal">
-            <h3>Programming and systems</h3>
-            <p>Python, JavaScript, C/C++, Java, SQL, HTML/CSS, APIs, full-stack prototypes.</p>
-          </article>
-          <article class="skill-panel reveal">
-            <h3>ML and data science</h3>
-            <p>Machine learning, data analysis, visualization, statistics, model-driven exploration.</p>
-          </article>
-          <article class="skill-panel reveal">
-            <h3>Spatial and environmental computing</h3>
-            <p>GIS/raster reasoning, spatial modeling, drought and water-risk analysis, sustainability analytics.</p>
-          </article>
-          <article class="skill-panel reveal">
-            <h3>Scientific computing direction</h3>
-            <p>Simulation, inverse-design thinking, self-assembly preparation, molecular design interests.</p>
-          </article>
-          <article class="skill-panel reveal">
-            <h3>Interfaces and visualization</h3>
-            <p>Streamlit, D3.js, React/Next.js, dashboards, technical storytelling, readable systems interfaces.</p>
-          </article>
-          <article class="skill-panel reveal">
-            <h3>Research practice</h3>
-            <p>Literature review, technical writing, reproducible analysis, experiment framing, careful claims.</p>
-          </article>
-        </div>
-      </section>
+  <section id="timeline">
+    <div class="wrap">
+      <div class="eyebrow reveal"><span class="idx">05</span> Experience &amp; credentials</div>
+      <h2 class="sec reveal">Research, engineering, and sustainability work.</h2>
+      <div class="tl">
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Research Trainee — Drought Propagation &amp; Spatial ML</h3><div class="org">ASU Rob Walton College of Global Futures</div></div><span class="when">Jan – May 2026</span></div><p>Applied Python-based computational modeling to compare Random Forest, MLP, NN-GLS, and RF-GLS models for drought-lag patterns, aligning geospatial raster/vector datasets and producing research documentation in an autonomous R&amp;D environment.</p></div>
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Student Lead — Urban Sustainability &amp; Resilience</h3><div class="org">Plant Futures, Arizona State University</div></div><span class="when">Aug 2025 – May 2026</span></div><p>Led stakeholder outreach and campus initiatives on climate resilience and sustainable food systems, strengthening scientific communication for research-facing audiences.</p></div>
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Water Data &amp; Sustainability Fellow</h3><div class="org">Tiger Mountain Foundations</div></div><span class="when">Aug – Dec 2025</span></div><p>Ran a low-cost, volunteer-led water monitoring pilot in South Phoenix, comparing agrivoltaic and open-sun growing beds to quantify irrigation demand and plant performance.</p></div>
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Computer Hardware &amp; Mission Assurance Specialist</h3><div class="org">NASA L'SPACE Mission Concept Academy</div></div><span class="when">Jan – Dec 2025</span></div><p>Specialized in Command &amp; Data Handling systems for an AI-controlled Mars rover; used Siemens NX for component design and integration, with risk analysis and requirements verification.</p></div>
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Software Engineer Intern — Full-Stack &amp; Cloud</h3><div class="org">Briskon Technologies Pvt. Ltd. · Bengaluru</div></div><span class="when">May – Aug 2025</span></div><p>Built scalable, data-driven full-stack and cloud workflows involving APIs, backend services, and reliability-oriented development practices for production web applications.</p></div>
+        <div class="tl-item reveal"><div class="tl-head"><div><h3>Sustainability Intern — Water Risk Management</h3><div class="org">Sujalaam Sustainability · Gandhinagar</div></div><span class="when">Jan – May 2022</span></div><p>Supported community water-risk assessment through environmental data collection and field acquisition, synthesizing findings on groundwater depletion and contamination.</p></div>
+      </div>
+      <div class="cert-grid">
+        <div class="cert reveal"><div><div class="c-name">Policy, Technology &amp; Carbon-Free Cities</div><div class="c-org">University of Colorado Boulder</div></div><span class="c-date">Jan 2026</span></div>
+        <div class="cert reveal"><div><div class="c-name">Resilience Monitoring &amp; Evaluation (RM&amp;E)</div><div class="c-org">The World Bank Group</div></div><span class="c-date">Dec 2025</span></div>
+        <div class="cert reveal"><div><div class="c-name">Climate Change: From Learning to Action</div><div class="c-org">UNITAR</div></div><span class="c-date">Aug 2025</span></div>
+        <div class="cert reveal"><div><div class="c-name">Advanced Learning Algorithms</div><div class="c-org">DeepLearning.AI</div></div><span class="c-date">Jul 2024</span></div>
+        <div class="cert reveal"><div><div class="c-name">Introduction to ESG</div><div class="c-org">LinkedIn</div></div><span class="c-date">May 2026</span></div>
+      </div>
+    </div>
+  </section>
 
-      <section id="experience" class="section experience-section" data-stage="timeline">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Experience and Credentials</p>
-          <h2>Applied sustainability work, academic service, and targeted learning.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <time>Aug-Dec 2025</time>
-            <div>
-              <h3>Water Data and Sustainability Fellow</h3>
-              <p class="meta">Tiger Mountain Foundation · Environment</p>
-              <p>
-                Volunteer-led water monitoring work in South Phoenix comparing agrivoltaic and
-                open-sun growing beds to quantify irrigation demand and plant performance.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <time>Jan-May 2025</time>
-            <div>
-              <h3>Campus Ambassador</h3>
-              <p class="meta">Adobe · Education</p>
-              <p>Supported student-facing technology engagement and creative software awareness.</p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <time>2025-2026</time>
-            <div>
-              <h3>Selected Sustainability Credentials</h3>
-              <p class="meta">LinkedIn Learning · CU Boulder · World Bank Group · UNITAR</p>
-              <p>
-                ESG, carbon-free cities, resilience monitoring and evaluation, and climate learning
-                credentials that reinforce the sustainability and systems direction.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <time>2022</time>
-            <div>
-              <h3>Water Sustainability Intern</h3>
-              <p class="meta">Sujalaam Sustainability LLP · Environment</p>
-              <p>
-                Collaborated on a sustainability initiative focused on assessing and mitigating local
-                water risks, including project-report work for an NCC initiative.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
+  <div class="bond" aria-hidden="true"><span class="seg"></span><span class="node"></span><span class="seg"></span><span class="node alt"></span><span class="seg"></span><span class="node"></span><span class="seg"></span></div>
 
-      <section id="contact" class="section contact-section" data-stage="molecular-city">
-        <div class="contact-card reveal">
-          <p class="eyebrow">Contact</p>
-          <h2>Open to research, internship, and collaboration opportunities.</h2>
-          <p>
-            I am interested in opportunities that connect rigorous computation with real physical
-            systems: sustainability data, urban resilience, scientific software, ML, and molecular
-            self-assembly research directions.
-          </p>
-          <div class="contact-actions">
-            <a class="button button-primary" href="mailto:tsharm43@asu.edu">tsharm43@asu.edu</a>
-            <a class="button button-ghost" href="https://www.linkedin.com/in/tejaspin15" target="_blank" rel="noreferrer">linkedin.com/in/tejaspin15</a>
-          </div>
-        </div>
-      </section>
-    </main>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="eyebrow reveal" style="justify-content:center"><span class="idx">06</span> Get in touch</div>
+      <h2 class="reveal">Open to research, internships, and interdisciplinary collaboration.</h2>
+      <p class="lead reveal">If you're working at the intersection of machine learning, sustainability, scientific computing, or molecular design — or just want to compare notes — I'd love to hear from you.</p>
+      <div class="contact-row reveal">
+        <a href="mailto:s.tejas.ak@gmail.com" class="btn primary">s.tejas.ak@gmail.com</a>
+        <a href="https://www.linkedin.com/in/tejaspin15/" target="_blank" rel="noopener" class="btn ghost">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="foot">
+      <span>Tejas Sharma — Tempe, AZ</span>
+      <span>Single-page portfolio · terrain → lattice</span>
+    </div>
+  </section>
+</main>
 
-    <footer class="site-footer">
-      <span>Tejas Sharma</span>
-      <a href="mailto:tsharm43@asu.edu">tsharm43@asu.edu</a>
-      <a href="https://www.linkedin.com/in/tejaspin15" target="_blank" rel="noreferrer">LinkedIn</a>
-    </footer>
+<button id="toTop" aria-label="Back to top">↑</button>
 
-    <script src="./app.js"></script>
-  </body>
+<script src="js/main.js" defer></script>
+</body>
 </html>

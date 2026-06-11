@@ -1,44 +1,54 @@
-# Tejas Sharma Research-Tech Portfolio
+# Tejas Sharma — Portfolio
 
-A static, premium single-page portfolio for Tejas Sharma. The visual identity connects sustainability, urban systems, data visualization, machine learning, scientific computing, and emerging computational bionanotechnology research directions connected to Professor Petr Šulc's area.
+Single-page portfolio: ASU Computer Science · machine learning · sustainability &
+climate data · scientific computing · computational molecular design.
 
-## Local Preview
+## Structure
 
-From inside the unzipped folder, run:
-
-```bash
-python3 -m http.server 4173
+```
+site/
+├── index.html        # all page content (edit text here)
+├── css/style.css     # all styles (colors are CSS variables at the top)
+├── js/main.js        # navigation, scroll-spy, reveal animations, canvas background
+└── assets/
+    ├── bg_hero.jpg       # hero plate: city + data grid
+    ├── bg_research.jpg   # research plate: city -> molecular/DNA blend
+    ├── bg_texture.jpg    # subtle texture behind cards
+    └── bg_contact.jpg    # contact plate: city lights + molecular network
 ```
 
-Then open:
+## Run locally
 
-```text
-http://localhost:4173
-```
+Option 1: double-click `index.html`.
+Option 2 (recommended): from this folder run
 
-If the folder is in Downloads:
+    python3 -m http.server 8000
 
-```bash
-cd ~/Downloads/research-tech-portfolio
-python3 -m http.server 4173
-```
+then open http://localhost:8000
 
-## Deploy
+## Deploy (free static hosting)
 
-This is a static site with no build step. Deploy the `research-tech-portfolio` folder to Vercel, Netlify, Render static sites, GitHub Pages, Cloudflare Pages, or any static host.
+- **Netlify**: go to https://app.netlify.com/drop and drag this whole folder in. Done.
+- **Vercel**: install the CLI (`npm i -g vercel`), run `vercel` inside this folder,
+  choose "Other" as the framework.
+- **GitHub Pages**: push this folder's contents to a repository, then enable
+  Pages (Settings → Pages → Deploy from branch → main, root).
 
-## Files
+## Editing
 
-- `index.html` contains the page content and metadata.
-- `styles.css` contains the visual system, responsive layout, and reduced-motion support.
-- `app.js` contains the scroll-reactive environmental, urbanscape, and molecular background animation.
-- `favicon.svg` contains the initials-based site mark.
+- **Text/content**: everything is plain HTML in `index.html`. Project cards are
+  `<article class="proj">` blocks — copy/delete/reorder freely. Timeline items,
+  certifications, and skills work the same way.
+- **Colors**: CSS variables at the top of `css/style.css`
+  (`--teal`, `--green`, `--cyan`, `--gold`, `--base`).
+- **Backgrounds**: swap any JPG in `assets/` (keep the same filename), or change
+  the `--p-*` variables at the very top of `css/style.css`. To use a video loop
+  later, add a `<video autoplay muted loop playsinline>` inside `.bg-stack` in
+  `index.html` and remove the matching plate div.
+- **Contact links**: search `index.html` for `mailto:` and `linkedin.com`.
 
-## Contact Details
+## Accessibility / performance
 
-- Email: `tsharm43@asu.edu`
-- LinkedIn: `https://www.linkedin.com/in/tejaspin15`
-
-## Design Concept
-
-The background tells a quiet research story. The hero opens with a dark environmental data grid and refined city horizon. Profile sections introduce green corridors, transit-like lines, and climate overlays. Research and project sections gradually blend the urbanscape into DNA-helix curves, node-bond networks, and lattice-like molecular motifs inspired by computational bionanotechnology, molecular self-assembly, and nanoscale simulation.
+- Respects `prefers-reduced-motion` (animation stops, static background).
+- Keyboard-focus rings on buttons; semantic HTML; mobile responsive.
+- Total weight ≈ 300 KB; no build step, no dependencies, fully static.
