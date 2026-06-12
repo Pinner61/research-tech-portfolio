@@ -1,54 +1,57 @@
-# Tejas Sharma — Portfolio
+# Tejas Sharma — Portfolio (v3)
 
-Single-page portfolio: ASU Computer Science · machine learning · sustainability &
-climate data · scientific computing · computational molecular design.
+Single-page portfolio with a custom WebGL background that morphs **terrain →
+city → molecular lattice → DNA helix** as you scroll, an SVG urban-sustainability
+cityscape (solar arrays, wind turbines, transit, parks) that rises and dissolves
+across the same arc, and a magical custom cursor (glow halo, spring ring, sparkle
+trail, click bursts, magnetic buttons).
 
 ## Structure
+```
+tejas-portfolio-v3/
+├── index.html        # all content (edit text here)
+├── css/style.css     # styles — palette = CSS vars at top
+├── js/main.js        # WebGL engine + cursor + cityscape + navigation
+└── README.md
+```
 
-```
-site/
-├── index.html        # all page content (edit text here)
-├── css/style.css     # all styles (colors are CSS variables at the top)
-├── js/main.js        # navigation, scroll-spy, reveal animations, canvas background
-└── assets/
-    ├── bg_hero.jpg       # hero plate: city + data grid
-    ├── bg_research.jpg   # research plate: city -> molecular/DNA blend
-    ├── bg_texture.jpg    # subtle texture behind cards
-    └── bg_contact.jpg    # contact plate: city lights + molecular network
-```
+## Tech
+- **Raw WebGL** (no dependencies): fluid fbm-noise gradient shader + ~7,000 GPU
+  particles with 4 morph targets blended by scroll, additive glow, cursor
+  repulsion, slow orbital camera.
+- **GSAP + ScrollTrigger** load from cdnjs as progressive enhancement (hero
+  parallax, header skew-ins, alternating card slides). Site is fully animated
+  without them — vanilla fallbacks cover everything.
+- **SVG cityscape**: 3 depth layers, solar-panel rooftops, 2 wind turbines with
+  spinning blades, transit pod that glides along the track, ~150 procedurally-
+  seeded twinkling windows. Opacity envelope peaks across about/research/projects.
+- **Magical cursor**: spring-loaded ring, glow halo, sparkle trail (110-particle
+  pool), click bursts + ripple rings, magnetic pull on buttons. Touch devices
+  skip all of it automatically.
+- Adaptive quality (particle count steps down if frames run slow), DPR cap,
+  `prefers-reduced-motion` support.
 
 ## Run locally
-
-Option 1: double-click `index.html`.
-Option 2 (recommended): from this folder run
-
+Double-click `index.html`, or for a local server:
     python3 -m http.server 8000
+Then open http://localhost:8000
 
-then open http://localhost:8000
-
-## Deploy (free static hosting)
-
-- **Netlify**: go to https://app.netlify.com/drop and drag this whole folder in. Done.
-- **Vercel**: install the CLI (`npm i -g vercel`), run `vercel` inside this folder,
-  choose "Other" as the framework.
-- **GitHub Pages**: push this folder's contents to a repository, then enable
-  Pages (Settings → Pages → Deploy from branch → main, root).
+## Deploy (free, static)
+- **Netlify**: drag this folder onto https://app.netlify.com/drop
+- **Vercel**: run `vercel` inside the folder (framework: Other)
+- **GitHub Pages**: push contents to a repo → Settings → Pages → main branch
 
 ## Editing
+- **Text**: plain HTML in `index.html`. Project cards = `.pcard` blocks.
+- **Colors**: `--teal --green --cyan --gold --base` at top of `css/style.css`.
+- **Particle morph shapes**: see `targets()` in `js/main.js` — A=terrain, B=city,
+  C=lattice, D=helix.
+- **Cityscape**: SVG markup near the top of `index.html`. Buildings, solar
+  arrays, turbines, windows — all editable as plain SVG.
+- **Stage rail names**: `.rail-stages` in `index.html`.
 
-- **Text/content**: everything is plain HTML in `index.html`. Project cards are
-  `<article class="proj">` blocks — copy/delete/reorder freely. Timeline items,
-  certifications, and skills work the same way.
-- **Colors**: CSS variables at the top of `css/style.css`
-  (`--teal`, `--green`, `--cyan`, `--gold`, `--base`).
-- **Backgrounds**: swap any JPG in `assets/` (keep the same filename), or change
-  the `--p-*` variables at the very top of `css/style.css`. To use a video loop
-  later, add a `<video autoplay muted loop playsinline>` inside `.bg-stack` in
-  `index.html` and remove the matching plate div.
-- **Contact links**: search `index.html` for `mailto:` and `linkedin.com`.
-
-## Accessibility / performance
-
-- Respects `prefers-reduced-motion` (animation stops, static background).
-- Keyboard-focus rings on buttons; semantic HTML; mobile responsive.
-- Total weight ≈ 300 KB; no build step, no dependencies, fully static.
+## Notes
+- Fonts (Google Fonts) and GSAP (cdnjs) load over the internet; everything else
+  is local. Offline, the site still works with system fonts and vanilla
+  animations.
+- Contact: email + LinkedIn only (no GitHub or resume links).
